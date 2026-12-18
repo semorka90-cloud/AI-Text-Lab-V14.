@@ -1,0 +1,11 @@
+{
+  "model": "gemma3:1b",
+  "api_url": "http://127.0.0.1:11434/api/chat",
+  "timeout": 120,
+  "temperature": 0.3,
+  "max_items": 10,
+  "max_chars": 2500,
+  "input_file": "data/sample_texts.csv",
+  "output_dir": "results",
+  "task": "summary"
+}

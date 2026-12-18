@@ -1,0 +1,13 @@
+test_config_invalid_temperature (test_app.TestAITool.test_config_invalid_temperature) ... ok
+test_connection_error (test_app.TestAITool.test_connection_error) ... ok
+test_demo_uses_instruction (test_app.TestAITool.test_demo_uses_instruction) ... ok
+test_end_to_end (test_app.TestAITool.test_end_to_end) ... ok
+test_invalid_response_json (test_app.TestAITool.test_invalid_response_json) ... ok
+test_json_csv_input_cleaning (test_app.TestAITool.test_json_csv_input_cleaning) ... ok
+test_missing_file (test_app.TestAITool.test_missing_file) ... ok
+test_real_http_request_to_demo_server (test_app.TestAITool.test_real_http_request_to_demo_server) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.838s
+
+OK
